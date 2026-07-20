@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+backend/uploads/
+backend/generated_docs/
+backend/data/
+*.db
